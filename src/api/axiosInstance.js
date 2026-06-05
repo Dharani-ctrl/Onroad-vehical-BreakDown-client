@@ -1,8 +1,8 @@
 import axios from 'axios';
 
 const axiosInstance = axios.create({
-  baseURL: 'http://localhost:5000/api',
-  withCredentials: true, // Send cookies with requests if using HTTP-only cookies
+  baseURL: 'https://onroad-vehical-breakdown-server.onrender.com/api',
+
 });
 
 axiosInstance.interceptors.request.use((config) => {
